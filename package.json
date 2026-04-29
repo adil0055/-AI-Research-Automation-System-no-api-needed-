@@ -1,0 +1,24 @@
+{
+  "name": "neuroforge-automation",
+  "version": "1.0.0",
+  "description": "AI Research Automation System - ChatGPT + Google + Antigravity Pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["automation", "ai", "chatgpt", "scraper"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0",
+    "cheerio": "^1.0.0",
+    "clipboardy": "^4.0.0",
+    "express": "^4.21.0",
+    "jsdom": "^25.0.0",
+    "puppeteer": "^24.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "socket.io": "^4.8.0"
+  }
+}
